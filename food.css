@@ -1,0 +1,38 @@
+.Food {
+    height: 100%;
+    weight:100%;
+    background-color: #c1ddee;
+    color: #4F4D82;
+}
+.Menu{
+       background-color: #C9C0DE;
+       color: #4F4D82;
+    
+
+}
+.meat{
+    color: #4F4D82;
+    background-color: #f2f2cf;
+
+
+
+}
+
+.titles {
+    font-size: 30px;
+    color: #4F4D82;
+}
+.Rouyan{
+
+    color: #4F4D82;
+    background-color: #C9C0DE;
+
+}
+.Lychee{
+    color: #4F4D82;
+    background-color: #f2f2cf;
+    font-size: 30px;
+
+
+
+}
